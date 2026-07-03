@@ -1,0 +1,12 @@
+# Datos descargados / cacheados (se re-descargan al ejecutar el notebook)
+data/
+*.parquet
+*.tif
+*.zip
+
+# Entorno
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.jupyter_cache/
+# uv.lock SÍ se commitea para reproducibilidad

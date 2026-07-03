@@ -18,6 +18,11 @@ md(r"""
 comparando dos conjuntos de datos globales y abiertos —y cómo hacerlo **rápido**
 gracias a los formatos optimizados para la nube.*
 
+> ⚠️ **Aviso importante.** Este cuaderno fue generado **al 100 % con Claude (IA)**, con el
+> único fin de ganar velocidad. **Puede contener errores** y **no ha sido revisado ni
+> verificado de forma sustantiva.** Tomá los resultados como un punto de partida para
+> explorar y adaptar —no como valores validados.
+
 Este cuaderno compara dos fuentes independientes, ambas gratuitas y de cobertura mundial:
 
 | Fuente | Qué aporta | Resolución |

@@ -1,5 +1,10 @@
 # Densidad edilicia en La Plata a partir de datos globales abiertos
 
+> ⚠️ **Aviso importante.** Este proyecto fue generado **al 100 % con Claude (IA)**, con el
+> único fin de ganar velocidad. **Puede contener errores** y **no ha sido revisado ni
+> verificado de forma sustantiva.** Tomá los resultados como un punto de partida para
+> explorar y adaptar —no como valores validados.
+
 Cuaderno reproducible (en español) que estima el **volumen y la altura de lo construido**
 en el casco urbano de La Plata comparando dos conjuntos de datos globales, gratuitos y
 optimizados para la nube:
